@@ -22,35 +22,32 @@
 
 ---
 
-<table>
-<tr>
-<td width="58%" valign="top">
+<div align="center">
 
-## 👨‍💻 Sobre mim
+<img src="https://img.shields.io/badge/01%20%E2%80%A2%20SOBRE%20MIM-211A46?style=for-the-badge&labelColor=211A46" alt="Sobre mim"/>
+
+</div>
 
 Sou formado em **Análise e Desenvolvimento de Sistemas pela Estácio** e atuo com desenvolvimento de sites, aplicações e sistemas desde 2024.
 
 Gosto de transformar ideias em produtos digitais, unindo interface, lógica de negócio e integrações.
 
-- 💻 Desenvolvimento Full Stack
-- 🧠 Interesse em Inteligência Artificial e Machine Learning
-- 🔌 Integração de APIs e tratamento de dados
-- 🌱 Aprofundando conhecimentos em Java, Spring Boot e Cloud
-- 🎯 Buscando criar soluções úteis, organizadas e acessíveis
+<div align="center">
 
-</td>
-<td width="42%" valign="top">
+<img src="https://img.shields.io/badge/FULL%20STACK-6D4AFF?style=for-the-badge&logo=github&logoColor=white" alt="Full Stack"/>
+<img src="https://img.shields.io/badge/INTELIG%C3%8ANCIA%20ARTIFICIAL-4936A8?style=for-the-badge&logo=probot&logoColor=white" alt="Inteligência Artificial"/>
+<img src="https://img.shields.io/badge/APIs%20%26%20DADOS-30245F?style=for-the-badge&logo=fastapi&logoColor=white" alt="APIs e dados"/>
+<img src="https://img.shields.io/badge/JAVA%20%26%20CLOUD-4936A8?style=for-the-badge&logo=spring&logoColor=white" alt="Java e Cloud"/>
 
-## 🎯 Atualmente
+</div>
 
-- Construindo projetos próprios
-- Evoluindo em arquitetura de software
-- Explorando IA e sistemas de recomendação
-- Aprimorando boas práticas de desenvolvimento
+<div align="center">
 
-</td>
-</tr>
-</table>
+<img src="https://img.shields.io/badge/02%20%E2%80%A2%20FOCO%20ATUAL-211A46?style=for-the-badge&labelColor=211A46" alt="Foco atual"/>
+
+**🚀 Construindo projetos próprios**　 **🏗️ Evoluindo em arquitetura**　 **🧠 Explorando IA**　 **✨ Aprimorando boas práticas**
+
+</div>
 
 ## 🧰 Tech stack
 
@@ -77,49 +74,35 @@ Gosto de transformar ideias em produtos digitais, unindo interface, lógica de n
 
 ## 🚀 Projetos em destaque
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<div align="center">
+
+<a href="https://github.com/Gremoryxzz/NeuroTutor"><img src="https://img.shields.io/badge/🧠%20NEUROTUTOR-292052?style=for-the-badge&labelColor=17132E" alt="NeuroTutor"/></a>
+<a href="https://github.com/Gremoryxzz/libris"><img src="https://img.shields.io/badge/📚%20LIBRIS-292052?style=for-the-badge&labelColor=17132E" alt="Libris"/></a>
+<a href="https://github.com/Gremoryxzz/FolhaPonto"><img src="https://img.shields.io/badge/🕒%20FOLHAPONTO-292052?style=for-the-badge&labelColor=17132E" alt="FolhaPonto"/></a>
+<a href="https://github.com/Gremoryxzz/appIgreja"><img src="https://img.shields.io/badge/⛪%20APPIGREJA-292052?style=for-the-badge&labelColor=17132E" alt="AppIgreja"/></a>
+<a href="https://github.com/Gremoryxzz/-Wallace-Lopes-Portflio"><img src="https://img.shields.io/badge/🌐%20PORTFOLIO-292052?style=for-the-badge&labelColor=17132E" alt="Portfólio"/></a>
+
+</div>
 
 ### 🧠 [NeuroTutor](https://github.com/Gremoryxzz/NeuroTutor)
 
-Tutor de estudos com IA, com recursos de chat, leitura de PDFs, quizzes, flashcards e mapas mentais.
-
-</td>
-<td width="50%" valign="top">
+> Tutor de estudos com IA, com recursos de chat, leitura de PDFs, quizzes, flashcards e mapas mentais.
 
 ### 📚 [Libris](https://github.com/Gremoryxzz/libris)
 
-Sistema de recomendação de livros com integração a APIs, análise de dados e similaridade.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+> Sistema de recomendação de livros com integração a APIs, análise de dados e similaridade.
 
 ### 🕒 [FolhaPonto](https://github.com/Gremoryxzz/FolhaPonto)
 
-Aplicação para registro de jornada, pausas, histórico e cálculo de horas trabalhadas.
-
-</td>
-<td width="50%" valign="top">
+> Aplicação para registro de jornada, pausas, histórico e cálculo de horas trabalhadas.
 
 ### ⛪ [AppIgreja](https://github.com/Gremoryxzz/appIgreja)
 
-Aplicação para comunicação e organização de uma comunidade, com perfil e chat.
-
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
+> Aplicação para comunicação e organização de uma comunidade, com perfil e chat.
 
 ### 🌐 [Meu Portfólio](https://github.com/Gremoryxzz/-Wallace-Lopes-Portflio)
 
-Portfólio responsivo com temas claro/escuro, suporte a idiomas e animações.
-
-</td>
-</tr>
-</table>
+> Portfólio responsivo com temas claro/escuro, suporte a idiomas e animações.
 
 ## 🤝 Vamos nos conectar?
 
