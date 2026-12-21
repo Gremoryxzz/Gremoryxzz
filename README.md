@@ -76,33 +76,127 @@ Gosto de transformar ideias em produtos digitais, unindo interface, lógica de n
 
 <div align="center">
 
-<a href="https://github.com/Gremoryxzz/NeuroTutor"><img src="https://img.shields.io/badge/🧠%20NEUROTUTOR-292052?style=for-the-badge&labelColor=17132E" alt="NeuroTutor"/></a>
-<a href="https://github.com/Gremoryxzz/libris"><img src="https://img.shields.io/badge/📚%20LIBRIS-292052?style=for-the-badge&labelColor=17132E" alt="Libris"/></a>
-<a href="https://github.com/Gremoryxzz/FolhaPonto"><img src="https://img.shields.io/badge/🕒%20FOLHAPONTO-292052?style=for-the-badge&labelColor=17132E" alt="FolhaPonto"/></a>
-<a href="https://github.com/Gremoryxzz/appIgreja"><img src="https://img.shields.io/badge/⛪%20APPIGREJA-292052?style=for-the-badge&labelColor=17132E" alt="AppIgreja"/></a>
-<a href="https://github.com/Gremoryxzz/-Wallace-Lopes-Portflio"><img src="https://img.shields.io/badge/🌐%20PORTFOLIO-292052?style=for-the-badge&labelColor=17132E" alt="Portfólio"/></a>
+<a href="https://github.com/Gremoryxzz/NeuroTutor"><img src="https://img.shields.io/badge/⭐%20DESTAQUE-NEUROTUTOR-7C3AED?style=for-the-badge&labelColor=17132E" alt="Projeto em destaque NeuroTutor"/></a>
+<a href="https://github.com/Gremoryxzz/libris"><img src="https://img.shields.io/badge/IA%20%26%20DADOS-LIBRIS-5B43B5?style=for-the-badge&labelColor=17132E" alt="Libris"/></a>
+<a href="https://github.com/Gremoryxzz/-Wallace-Lopes-Portflio"><img src="https://img.shields.io/badge/WEB-PORTFOLIO-5B43B5?style=for-the-badge&labelColor=17132E" alt="Portfólio"/></a>
 
 </div>
 
-### 🧠 [NeuroTutor](https://github.com/Gremoryxzz/NeuroTutor)
+### 🧠 NeuroTutor
+> **Seu ambiente de estudos com inteligência artificial.**
 
-> Tutor de estudos com IA, com recursos de chat, leitura de PDFs, quizzes, flashcards e mapas mentais.
+Faça perguntas, envie PDFs e transforme conteúdo em materiais de estudo. O NeuroTutor reúne ferramentas para apoiar a aprendizagem em uma única aplicação.
 
-### 📚 [Libris](https://github.com/Gremoryxzz/libris)
+- 💬 Chat com IA em português e consulta complementar à Wikipedia.
+- 📄 Envio de PDFs para fazer perguntas e gerar resumos.
+- 🃏 Geração de flashcards, quizzes e mapas mentais.
+- 📊 Histórico e progresso salvos localmente.
 
-> Sistema de recomendação de livros com integração a APIs, análise de dados e similaridade.
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"/> <img src="https://img.shields.io/badge/Groq%20%2F%20LLaMA-6D4AFF?style=flat-square" alt="Groq e LLaMA"/> <img src="https://img.shields.io/badge/Wikipedia-000000?style=flat-square&logo=wikipedia&logoColor=white" alt="Wikipedia"/> <img src="https://img.shields.io/badge/PDF.js-BB2D2D?style=flat-square" alt="PDF.js"/> <img src="https://img.shields.io/badge/HTML%20%2F%20CSS%20%2F%20JS-E34F26?style=flat-square" alt="HTML CSS JavaScript"/>
 
-### 🕒 [FolhaPonto](https://github.com/Gremoryxzz/FolhaPonto)
+<div align="right">
 
-> Aplicação para registro de jornada, pausas, histórico e cálculo de horas trabalhadas.
+[↗ Ver repositório](https://github.com/Gremoryxzz/NeuroTutor)
 
-### ⛪ [AppIgreja](https://github.com/Gremoryxzz/appIgreja)
+</div>
 
-> Aplicação para comunicação e organização de uma comunidade, com perfil e chat.
+---
 
-### 🌐 [Meu Portfólio](https://github.com/Gremoryxzz/-Wallace-Lopes-Portflio)
+### 📚 Libris
+> **Descubra sua próxima leitura com recomendações personalizadas.**
 
-> Portfólio responsivo com temas claro/escuro, suporte a idiomas e animações.
+Sistema de recomendação de livros que combina dados de catálogos públicos e técnicas de análise para sugerir títulos de acordo com preferências e similaridade entre livros.
+
+- 🔎 Busca de livros por nome.
+- 🌐 Integração com Google Books e Open Library.
+- 🧠 Recomendações baseadas em similaridade e análise de texto.
+- 📊 Processamento de dados e interface interativa.
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/Pandas%20%2F%20NumPy-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas e NumPy"/> <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="Scikit-learn"/> <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit"/> <img src="https://img.shields.io/badge/NLP-4936A8?style=flat-square" alt="NLP"/>
+
+<div align="right">
+
+[↗ Ver repositório](https://github.com/Gremoryxzz/libris)
+
+</div>
+
+---
+
+### 🛍️ Desejo Rosa
+> **Loja virtual com recursos de gestão e experiência de compra.**
+
+Projeto de e-commerce com funcionalidades para administrar produtos e acompanhar pedidos, incluindo recursos de pagamento e entrega.
+
+- 🛒 Loja virtual e painel administrativo.
+- 📦 Controle de estoque e rastreamento de pedidos.
+- 🔐 Autenticação de usuários.
+- 💳 Integração de pagamento com Mercado Pago e cálculo de frete por CEP.
+
+<div align="right">
+
+[↗ Ver repositório](https://github.com/Gremoryxzz/Desejo-Rosa)
+
+</div>
+
+---
+
+### 🕒 FolhaPonto
+> **Organização e acompanhamento da jornada de trabalho.**
+
+Aplicação web para registrar horários e acompanhar a rotina de trabalho de forma simples.
+
+- 🟢 Registro de entrada, saída e pausas.
+- 🗓️ Histórico de marcações.
+- ⏱️ Cálculo básico de horas trabalhadas.
+- 🧩 Regras para evitar registros duplicados consecutivos.
+
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
+
+<div align="right">
+
+[↗ Ver repositório](https://github.com/Gremoryxzz/FolhaPonto)
+
+</div>
+
+---
+
+### ⛪ AppIgreja
+> **Comunicação e organização para uma comunidade.**
+
+Aplicação com telas para acesso, gerenciamento de perfil e interação entre usuários.
+
+- 🔐 Tela de login e gerenciamento de conta.
+- 👤 Visualização e edição de perfil.
+- 💬 Chat entre usuários.
+- 🧭 Navegação entre as principais áreas do aplicativo.
+
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
+
+<div align="right">
+
+[↗ Ver repositório](https://github.com/Gremoryxzz/appIgreja)
+
+</div>
+
+---
+
+### 🌐 Meu Portfólio
+> **Minha presença profissional na web.**
+
+Site responsivo para apresentar minha trajetória, habilidades, projetos e canais de contato.
+
+- 📱 Layout adaptável para celular e desktop.
+- 🌗 Tema claro/escuro e conteúdo em português e inglês.
+- ✨ Fundo animado, linha do tempo e cards interativos.
+- 📬 Links diretos para contato e redes profissionais.
+
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5"/> <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3"/> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
+
+<div align="right">
+
+[↗ Ver repositório](https://github.com/Gremoryxzz/-Wallace-Lopes-Portflio) · [🌍 Acessar site](https://gremoryxzz.github.io/-Wallace-Lopes-Portflio/)
+
+</div>
 
 ## 🤝 Vamos nos conectar?
 
