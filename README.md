@@ -15,7 +15,7 @@
 
 <a href="https://github.com/Gremoryxzz"><img src="https://img.shields.io/badge/GitHub-Gremoryxzz-17152E?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 <a href="https://www.linkedin.com/in/wallace-lopes-dev/"><img src="https://img.shields.io/badge/LinkedIn-Wallace_Lopes-17152E?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn"/></a>
-<a href="https://gremoryxzz.github.io/-Wallace-Lopes-Portflio/"><img src="https://img.shields.io/badge/Portfolio-Visitar-17152E?style=for-the-badge&logo=firefoxbrowser&logoColor=9B7BFF" alt="Portfólio"/></a>
+<a href="https://gremoryxzz.github.io/Wallace-lopes-portifolio/"><img src="https://img.shields.io/badge/Portfolio-Visitar-17152E?style=for-the-badge&logo=firefoxbrowser&logoColor=9B7BFF" alt="Portfólio"/></a>
 <a href="mailto:wallacegremory@gmail.com"><img src="https://img.shields.io/badge/E--mail-Contato-17152E?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="E-mail"/></a>
 
 </div>
@@ -78,7 +78,7 @@ Gosto de transformar ideias em produtos digitais, unindo interface, lógica de n
 
 <a href="https://github.com/Gremoryxzz/NeuroTutor"><img src="https://img.shields.io/badge/⭐%20DESTAQUE-NEUROTUTOR-7C3AED?style=for-the-badge&labelColor=17132E" alt="Projeto em destaque NeuroTutor"/></a>
 <a href="https://github.com/Gremoryxzz/libris"><img src="https://img.shields.io/badge/IA%20%26%20DADOS-LIBRIS-5B43B5?style=for-the-badge&labelColor=17132E" alt="Libris"/></a>
-<a href="https://github.com/Gremoryxzz/-Wallace-Lopes-Portflio"><img src="https://img.shields.io/badge/WEB-PORTFOLIO-5B43B5?style=for-the-badge&labelColor=17132E" alt="Portfólio"/></a>
+<a href="https://github.com/Gremoryxzz/Wallace-lopes-portifolio"><img src="https://img.shields.io/badge/WEB-PORTFOLIO-5B43B5?style=for-the-badge&labelColor=17132E" alt="Portfólio"/></a>
 
 </div>
 
@@ -140,7 +140,7 @@ Projeto de e-commerce com funcionalidades para administrar produtos e acompanhar
 
 ---
 
-### 🕒 FolhaPonto
+### 🕒 Chronos
 > **Organização e acompanhamento da jornada de trabalho.**
 
 Aplicação web para registrar horários e acompanhar a rotina de trabalho de forma simples.
@@ -154,13 +154,13 @@ Aplicação web para registrar horários e acompanhar a rotina de trabalho de fo
 
 <div align="right">
 
-[↗ Ver repositório](https://github.com/Gremoryxzz/FolhaPonto)
+[↗ Ver repositório](https://github.com/Gremoryxzz/Chronos)
 
 </div>
 
 ---
 
-### ⛪ AppIgreja
+### ⛪ ICP
 > **Comunicação e organização para uma comunidade.**
 
 Aplicação com telas para acesso, gerenciamento de perfil e interação entre usuários.
@@ -174,13 +174,13 @@ Aplicação com telas para acesso, gerenciamento de perfil e interação entre u
 
 <div align="right">
 
-[↗ Ver repositório](https://github.com/Gremoryxzz/appIgreja)
+[↗ Ver repositório](https://github.com/Gremoryxzz/ICP)
 
 </div>
 
 ---
 
-### 🌐 Meu Portfólio
+### 🌐 Wallace-lopes-portifolio
 > **Minha presença profissional na web.**
 
 Site responsivo para apresentar minha trajetória, habilidades, projetos e canais de contato.
@@ -194,7 +194,7 @@ Site responsivo para apresentar minha trajetória, habilidades, projetos e canai
 
 <div align="right">
 
-[↗ Ver repositório](https://github.com/Gremoryxzz/-Wallace-Lopes-Portflio) · [🌍 Acessar site](https://gremoryxzz.github.io/-Wallace-Lopes-Portflio/)
+[↗ Ver repositório](https://github.com/Gremoryxzz/Wallace-lopes-portifolio) · [🌍 Acessar site](https://gremoryxzz.github.io/Wallace-lopes-portifolio/)
 
 </div>
 
@@ -203,7 +203,7 @@ Site responsivo para apresentar minha trajetória, habilidades, projetos e canai
 <div align="center">
 
 <a href="https://www.linkedin.com/in/wallace-lopes-dev/"><img src="https://img.shields.io/badge/LinkedIn-Conectar-242044?style=for-the-badge&logo=linkedin" alt="LinkedIn"/></a>
-<a href="https://gremoryxzz.github.io/-Wallace-Lopes-Portflio/"><img src="https://img.shields.io/badge/Portfólio-Acessar-242044?style=for-the-badge&logo=googlechrome" alt="Portfólio"/></a>
+<a href="https://gremoryxzz.github.io/Wallace-lopes-portifolio/"><img src="https://img.shields.io/badge/Portfólio-Acessar-242044?style=for-the-badge&logo=googlechrome" alt="Portfólio"/></a>
 <a href="mailto:wallacegremory@gmail.com"><img src="https://img.shields.io/badge/Email-Enviar_mensagem-242044?style=for-the-badge&logo=gmail" alt="E-mail"/></a>
 
 <br/><br/>
